@@ -621,9 +621,10 @@
       ? DATA.projects
       : DATA.projects.filter(function (p) { return p.filter === activeFilter; });
 
-    container.innerHTML = filtered.map(function (proj) {
+    container.innerHTML = filtered.map(function (proj, idx) {
       var title = isAr ? proj.titleAr : proj.titleEn;
       var desc = isAr ? proj.descAr : proj.descEn;
+      var isFeatured = (activeFilter === 'all' && idx === 0);
       var mediaHtml = proj.image
         ? '<div class="project-media"><img src="' + proj.image + '" alt="' + title + '" loading="lazy"></div>'
         : '<div class="project-media project-media-icon"><i class="fas ' + proj.icon + '"></i></div>';
@@ -642,10 +643,10 @@
           + '<i class="fab fa-github"></i> ' + (isAr ? 'الكود' : 'GitHub') + '</a>';
       }
 
-      return '<article class="project-card" data-project="' + proj.id + '">'
+      return '<article class="project-card' + (isFeatured ? ' project-featured' : '') + '" data-project="' + proj.id + '">'
         + mediaHtml
         + '<div class="project-body">'
-        + '<span class="project-badge">' + proj.badge + '</span>'
+        + '<span class="project-badge">' + (isFeatured ? (isAr ? '★ مشروع مميز · ' : '★ FEATURED · ') : '') + proj.badge + '</span>'
         + '<h3 class="project-title">' + title + '</h3>'
         + '<p class="project-desc">' + desc + '</p>'
         + '<div class="project-stack">' + stackHtml + '</div>'
@@ -1286,6 +1287,118 @@
 
     // Scroll progress bar & Back-to-top button
     initScrollEnhancements();
+    initPaletteSwitcher();
+    initScopeBuilder();
+    initStudioInteractions();
+  }
+
+  function initPaletteSwitcher() {
+    var toggle = document.getElementById('palette-toggle');
+    var menu = document.getElementById('palette-menu');
+    if (!toggle || !menu) return;
+
+    var saved = localStorage.getItem('sanad_palette') || 'teal';
+    function applyPalette(name) {
+      document.documentElement.setAttribute('data-palette', name);
+      localStorage.setItem('sanad_palette', name);
+      menu.querySelectorAll('.palette-opt').forEach(function (btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-palette') === name);
+      });
+    }
+    applyPalette(saved);
+
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !menu.hidden;
+      menu.hidden = open;
+      toggle.setAttribute('aria-expanded', String(!open));
+    });
+
+    menu.addEventListener('click', function (e) {
+      var opt = e.target.closest('.palette-opt');
+      if (!opt) return;
+      applyPalette(opt.getAttribute('data-palette'));
+      menu.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('#palette-picker')) {
+        menu.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  function initScopeBuilder() {
+    var typesWrap = document.getElementById('est-types');
+    var featsWrap = document.getElementById('est-features');
+    var sendBtn = document.getElementById('est-send');
+    var preview = document.getElementById('est-preview');
+    if (!typesWrap || !sendBtn) return;
+
+    function getSelection() {
+      var activeType = typesWrap.querySelector('.est-chip.active');
+      var typeVal = activeType ? activeType.getAttribute('data-val') : 'مشروع جديد';
+      var feats = Array.from(featsWrap.querySelectorAll('.est-chip.active')).map(function (b) {
+        return b.getAttribute('data-val');
+      });
+      return { type: typeVal, features: feats };
+    }
+
+    function updatePreview() {
+      var sel = getSelection();
+      if (preview) {
+        preview.textContent = 'المشروع المختار: ' + sel.type + (sel.features.length ? ' · المميزات: ' + sel.features.join('، ') : '');
+      }
+    }
+
+    typesWrap.addEventListener('click', function (e) {
+      var chip = e.target.closest('.est-chip');
+      if (!chip) return;
+      typesWrap.querySelectorAll('.est-chip').forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      updatePreview();
+    });
+
+    if (featsWrap) {
+      featsWrap.addEventListener('click', function (e) {
+        var chip = e.target.closest('.est-chip');
+        if (!chip) return;
+        chip.classList.toggle('active');
+        updatePreview();
+      });
+    }
+
+    sendBtn.addEventListener('click', function () {
+      var sel = getSelection();
+      var name = (document.getElementById('est-name')?.value || '').trim();
+      var notes = (document.getElementById('est-notes')?.value || '').trim();
+      var lines = ['مرحباً فريق SANAD، أرغب ببدء مشروع جديد:'];
+      if (name) lines.push('الاسم: ' + name);
+      lines.push('نوع المشروع: ' + sel.type);
+      if (sel.features.length) lines.push('المميزات المطلوبة: ' + sel.features.join('، '));
+      if (notes) lines.push('تفاصيل إضافية: ' + notes);
+      var url = 'https://wa.me/' + DATA.whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
+      window.open(url, '_blank', 'noopener');
+    });
+
+    updatePreview();
+  }
+
+  function initStudioInteractions() {
+    if (window.matchMedia('(pointer: coarse)').matches) return;
+    document.querySelectorAll('.btn-primary, .nav-cta, .magnetic-btn').forEach(function (btn) {
+      btn.addEventListener('mousemove', function (e) {
+        var r = btn.getBoundingClientRect();
+        var x = (e.clientX - r.left - r.width / 2) * 0.16;
+        var y = (e.clientY - r.top - r.height / 2) * 0.16;
+        btn.style.transform = 'translate(' + x.toFixed(1) + 'px, ' + y.toFixed(1) + 'px)';
+      });
+      btn.addEventListener('mouseleave', function () {
+        btn.style.transform = '';
+      });
+    });
   }
 
   function initScrollEnhancements() {
