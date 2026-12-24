@@ -86,34 +86,86 @@
     // المشاريع الحقيقية — أضف مشروعاً جديداً بإضافة عنصر واحد
     projects: [
       {
-        id: 'interior-decor', filter: 'decor', service: 'ARCH', count: 1,
-        cover: 'interior-decor.jpg',
-        images: ['interior-decor.jpg']
+        id: 'interior-decor', filter: 'decor', service: 'ARCH', count: 24,
+        cover: 'decor/decor1.jpg',
+        images: [
+          'decor/00.jpg','decor/22_1.jpg','decor/decor1.jpg','decor/decor2.jpg',
+          'decor/decor 2.jpg','decor/decor3.jpg','decor/decor4.jpg','decor/decor5.jpg',
+          'decor/decor6.jpg','decor/decor7.jpg','decor/decor8.jpg','decor/decor9.jpg',
+          'decor/decor10.jpg','decor/decor11.jpg','decor/decor12.jpg','decor/decor13.jpg',
+          'decor/decor14.jpg','decor/decor15.jpg','decor/decor16.jpg','decor/decor20.jpg',
+          'decor/decor21.jpg','decor/decor30.jpg','decor/decor31.jpg','decor/decor32.jpg'
+        ]
       },
       {
-        id: 'villa-design', filter: 'arch', service: 'ARCH', count: 1,
-        cover: 'arch-villa.jpg',
-        images: ['arch-villa.jpg']
+        id: 'villa-design', filter: 'arch', service: 'ARCH', count: 15,
+        cover: 'villa/villa.jpg',
+        images: [
+          'villa/villa.jpg','villa/villa2.jpg','villa/villa3.jpg','villa/villad.jpg',
+          'villa/villfg.jpg','villa/villa jg.jpg','villa/hdjd.jpg',
+          'villa/villaali3.jpg','villa/villaali11.jpg','villa/villaali12.jpg','villa/villaali14.jpg',
+          'villa/villa ali 1.jpg','villa/villa ali3.jpg','villa/villa ali4.jpg','villa/villa ali 5.jpg'
+        ]
       },
       {
-        id: 'facade-design', filter: 'facad', service: 'ARCH', count: 1,
-        cover: 'arch-villa.jpg',
-        images: ['arch-villa.jpg', 'interior-decor.jpg']
+        id: 'facade-design', filter: 'facad', service: 'ARCH', count: 13,
+        cover: 'facad/facad1ali.jpg',
+        images: [
+          'facad/0facadk.jpg','facad/0facadl.jpg','facad/facad0hj.jpg','facad/facad1ali.jpg',
+          'facad/end1.jpg','facad/endd.jpg','facad/hmod1.jpg','facad/hmod2.jpg','facad/hmod3.jpg',
+          'facad/hmod 4.jpg','facad/6مطعم اصل العرب_٠٨١٤١١.jpg',
+          'facad/واجهه العماره العقيد احمد سند نموذج 1.pdf','facad/واجهه العماره العقيد احمد سند نموذج 2.pdf'
+        ]
       },
       {
-        id: 'brand-identity', filter: 'graphic', service: 'DESIGN', count: 1,
-        cover: 'brand-identity.jpg',
-        images: ['brand-identity.jpg']
+        id: 'arch-plans', filter: 'facad', service: 'ENG', count: 5,
+        cover: 'plan/الدور الاول.pdf',
+        images: [
+          'plan/villa.pdf','plan/villa plan.pdf','plan/villaplan.pdf','plan/الدور الاول.pdf',
+          'plan/المخطط المعماري.psdا...psdالدكتورة كريمة.jpg'
+        ]
       },
       {
-        id: 'ui-design', filter: 'uiux', service: 'DESIGN', count: 1,
-        cover: 'uiux-software.jpg',
-        images: ['uiux-software.jpg']
+        id: 'brand-identity', filter: 'graphic', service: 'DESIGN', count: 16,
+        cover: 'graphic/شعار العيادة-01.jpg',
+        images: [
+          'graphic/1-01.jpg','graphic/2.jpg','graphic/3.jpg','graphic/Artboard 1.jpg',
+          'graphic/New Project.png','graphic/POSTER 2.jpg','graphic/wahas.jpg',
+          'graphic/1ربيع.png2.png','graphic/الجمعه ااعياده.jpg','graphic/تهنئة 1.jpg',
+          'graphic/دعوة زفاف.jpg','graphic/دعوة زفاف عبالله صالح.jpg','graphic/شعار العيادة-01.jpg',
+          'graphic/لوحه1.jpg','graphic/مولود.jpg','graphic/Business card.pdf'
+        ]
+      },
+      {
+        id: 'ui-design', filter: 'uiux', service: 'DESIGN', count: 7,
+        cover: 'uiux/Screenshot from 2025-12-16 09-34-15.png',
+        images: [
+          'uiux/Screenshot from 2025-12-16 09-34-15.png',
+          'uiux/Screenshot from 2025-12-16 09-34-31.png',
+          'uiux/Screenshot from 2025-12-16 09-34-41.png',
+          'uiux/Screenshot from 2025-12-16 09-35-04.png',
+          'uiux/Screenshot from 2025-12-16 09-35-26.png',
+          'uiux/Screenshot from 2025-12-16 09-35-36.png',
+          'uiux/Screenshot from 2025-12-16 09-35-55.png'
+        ]
+      },
+      {
+        id: 'motion-video', filter: 'uiux', service: 'MEDIA', count: 1,
+        cover: 'uiux/Screenshot from 2025-12-16 09-35-04.png',
+        images: ['uiux/video.webm']
+      },
+      {
+        id: 'ibrahim-app', filter: 'software', service: 'TECH', count: 1,
+        cover: 'software/ibrahim_app_icon.png',
+        images: ['software/ibrahim_app_icon.png']
       },
       {
         id: 'portfolio-website', filter: 'software', service: 'TECH', count: 1,
-        cover: 'uiux-software.jpg',
-        images: ['uiux-software.jpg', 'brand-identity.jpg']
+        images: []
+      },
+      {
+        id: 'gallery-generator', filter: 'software', service: 'TECH', count: 1,
+        images: []
       }
     ],
 

@@ -2433,3 +2433,111 @@ img { max-width: 100%; display: block; }
   transform: translateY(-3px);
   box-shadow: 0 10px 24px rgba(30, 144, 255, 0.4);
 }
+
+
+/* ============================================
+   ANIMATED NETWORK BACKGROUND & PREMIUM DEPTH
+   ============================================ */
+:root {
+  --primary-color: #38BDF8;
+  --primary-rgb: 56, 189, 248;
+  --palette-end: #1E90FF;
+  --palette-end-rgb: 30, 144, 255;
+  --palette-end-bright: #60A5FA;
+  --palette-end-bright-rgb: 96, 165, 250;
+}
+
+[data-theme="light"] {
+  --primary-color: #1E90FF;
+  --primary-rgb: 30, 144, 255;
+  --palette-end: #0284C7;
+  --palette-end-rgb: 2, 132, 199;
+  --palette-end-bright: #38BDF8;
+  --palette-end-bright-rgb: 56, 189, 248;
+}
+
+.network-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* Keep all page sections above the fixed animated canvas */
+.hero,
+.section,
+.footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Let the animated network & cosmic background shine through hero and dark sections */
+.hero {
+  background: radial-gradient(circle at 20% 20%, rgba(30, 144, 255, 0.12), transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(56, 189, 248, 0.1), transparent 50%),
+              rgba(7, 22, 50, 0.72) !important;
+}
+
+[data-theme="light"] .hero {
+  background: radial-gradient(circle at 20% 20%, rgba(30, 144, 255, 0.1), transparent 50%),
+              rgba(245, 247, 250, 0.78) !important;
+}
+
+.section-dark {
+  background: rgba(10, 31, 68, 0.78) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.section-white {
+  background: rgba(10, 31, 68, 0.86) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+[data-theme="light"] .section-white {
+  background: rgba(255, 255, 255, 0.84) !important;
+}
+
+.section-alt {
+  background: rgba(13, 43, 94, 0.82) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+[data-theme="light"] .section-alt {
+  background: rgba(245, 247, 250, 0.84) !important;
+}
+
+.footer {
+  background: rgba(7, 22, 50, 0.92) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Premium glassmorphic card polish */
+.service-card,
+.why-card,
+.testimonial-card,
+.portfolio-card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease;
+}
+
+.service-card:hover,
+.why-card:hover,
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.32);
+}
