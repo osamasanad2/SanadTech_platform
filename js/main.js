@@ -74,98 +74,111 @@
 
     // تصنيفات الفلترة
     portfolioFilters: [
-      { id: 'all', i18nKey: 'portfolio.filter.all' },
-      { id: 'arch', i18nKey: 'portfolio.filter.arch', color: '#AFA9EC' },
-      { id: 'decor', i18nKey: 'portfolio.filter.decor', color: '#5DCAA5' },
-      { id: 'facad', i18nKey: 'portfolio.filter.facad', color: '#1E90FF' },
-      { id: 'graphic', i18nKey: 'portfolio.filter.graphic', color: '#F2A623' },
-      { id: 'uiux', i18nKey: 'portfolio.filter.uiux', color: '#F0997B' },
-      { id: 'software', i18nKey: 'portfolio.filter.software', color: '#1E90FF' }
+      { id: 'all', labelAr: 'الكل', labelEn: 'All' },
+      { id: 'web', labelAr: 'منصات ويب', labelEn: 'Web Platforms' },
+      { id: 'mobile', labelAr: 'تطبيقات موبايل', labelEn: 'Mobile Apps' },
+      { id: 'tools', labelAr: 'أدوات وأنظمة', labelEn: 'Tools & Systems' }
     ],
 
-    // المشاريع الحقيقية — أضف مشروعاً جديداً بإضافة عنصر واحد
+    // المشاريع الرسمية من البورتفوليو (osama-sanad-portfolio)
     projects: [
       {
-        id: 'interior-decor', filter: 'decor', service: 'ARCH', count: 24,
-        cover: 'decor/decor1.jpg',
-        images: [
-          'decor/00.jpg','decor/22_1.jpg','decor/decor1.jpg','decor/decor2.jpg',
-          'decor/decor 2.jpg','decor/decor3.jpg','decor/decor4.jpg','decor/decor5.jpg',
-          'decor/decor6.jpg','decor/decor7.jpg','decor/decor8.jpg','decor/decor9.jpg',
-          'decor/decor10.jpg','decor/decor11.jpg','decor/decor12.jpg','decor/decor13.jpg',
-          'decor/decor14.jpg','decor/decor15.jpg','decor/decor16.jpg','decor/decor20.jpg',
-          'decor/decor21.jpg','decor/decor30.jpg','decor/decor31.jpg','decor/decor32.jpg'
-        ]
+        id: 'sanad-academy',
+        filter: 'web',
+        badge: 'WEB PLATFORM',
+        icon: 'fa-graduation-cap',
+        image: 'images/previews/sanad-academy.webp',
+        titleAr: 'أكاديمية سند — Sanad Academy',
+        titleEn: 'Sanad Academy',
+        descAr: 'منصة تعليم برمجة عربية متكاملة تضم 7 مسارات (171 درساً)، محرر أكواد تفاعلي داخل المتصفح، اختبارات، وشهادات قابلة للطباعة.',
+        descEn: 'Arabic-first programming platform with 7 full courses (171 lessons), in-browser code editors, quizzes, and printable certificates.',
+        stack: ['Next.js', 'React', 'TypeScript', 'Django'],
+        liveUrl: 'https://osamasanad2.github.io/sanad-academy/ar/',
+        repoUrl: 'https://github.com/osamasanad2/sanad-academy'
       },
       {
-        id: 'villa-design', filter: 'arch', service: 'ARCH', count: 15,
-        cover: 'villa/villa.jpg',
-        images: [
-          'villa/villa.jpg','villa/villa2.jpg','villa/villa3.jpg','villa/villad.jpg',
-          'villa/villfg.jpg','villa/villa jg.jpg','villa/hdjd.jpg',
-          'villa/villaali3.jpg','villa/villaali11.jpg','villa/villaali12.jpg','villa/villaali14.jpg',
-          'villa/villa ali 1.jpg','villa/villa ali3.jpg','villa/villa ali4.jpg','villa/villa ali 5.jpg'
-        ]
+        id: 'sanad-lingo',
+        filter: 'mobile',
+        badge: 'MOBILE APP',
+        icon: 'fa-mobile-screen-button',
+        image: null,
+        titleAr: 'سند لينغو — SanadLingo',
+        titleEn: 'SanadLingo',
+        descAr: 'تطبيق Flutter تفاعلي لتعلم البرمجة بأسلوب اللعب (16 مساراً، 112 درساً، 704 أسئلة) مع نقاط XP ومكافآت وواجهة عربية وإنجليزية.',
+        descEn: 'Gamified Flutter app for learning programming across 16 tracks (112 lessons, 704 questions) with XP rewards and bilingual UI.',
+        stack: ['Flutter', 'Dart', 'BLoC', 'Firebase'],
+        liveUrl: '',
+        repoUrl: 'https://github.com/osamasanad2/sanad-lingo'
       },
       {
-        id: 'facade-design', filter: 'facad', service: 'ARCH', count: 13,
-        cover: 'facad/facad1ali.jpg',
-        images: [
-          'facad/0facadk.jpg','facad/0facadl.jpg','facad/facad0hj.jpg','facad/facad1ali.jpg',
-          'facad/end1.jpg','facad/endd.jpg','facad/hmod1.jpg','facad/hmod2.jpg','facad/hmod3.jpg',
-          'facad/hmod 4.jpg','facad/6مطعم اصل العرب_٠٨١٤١١.jpg',
-          'facad/واجهه العماره العقيد احمد سند نموذج 1.pdf','facad/واجهه العماره العقيد احمد سند نموذج 2.pdf'
-        ]
+        id: 'ibrahim-islamic-app',
+        filter: 'mobile',
+        badge: 'MOBILE APP',
+        icon: 'fa-mosque',
+        image: null,
+        titleAr: 'تطبيق إبراهيم الإسلامي',
+        titleEn: 'Ibrahim Islamic App',
+        descAr: 'تطبيق Flutter شامل يجمع القرآن الكريم والتفسير ومواقيت الصلاة والأذكار والقبلة وحاسبة الزكاة ومساعد ذكاء اصطناعي يعمل دون إنترنت.',
+        descEn: 'Comprehensive Flutter app combining Quran, tafsir, prayer times, azkar, qibla, zakat calculator, and Gemini AI assistant.',
+        stack: ['Flutter', 'Dart', 'Gemini AI', 'Firebase'],
+        liveUrl: '',
+        repoUrl: 'https://github.com/osamasanad2/ibrahim_islamic_app'
       },
       {
-        id: 'arch-plans', filter: 'facad', service: 'ENG', count: 5,
-        cover: 'plan/الدور الاول.pdf',
-        images: [
-          'plan/villa.pdf','plan/villa plan.pdf','plan/villaplan.pdf','plan/الدور الاول.pdf',
-          'plan/المخطط المعماري.psdا...psdالدكتورة كريمة.jpg'
-        ]
+        id: 'sanad-islamic-app',
+        filter: 'mobile',
+        badge: 'ANDROID APP',
+        icon: 'fa-moon',
+        image: null,
+        titleAr: 'تطبيق سند الإسلامي',
+        titleEn: 'Sanad Islamic App',
+        descAr: 'تطبيق أندرويد أصلي للعبادات اليومية يضم أذكار الصباح والمساء، الورد اليومي، السبحة الإلكترونية، ومواقيت الصلاة وتنبيهات الأذان.',
+        descEn: 'Native Android application for daily Islamic practices featuring adhkar, daily wird, tasbeeh, and prayer time notifications.',
+        stack: ['Kotlin', 'Jetpack', 'MVVM', 'Room'],
+        liveUrl: '',
+        repoUrl: 'https://github.com/osamasanad2/Sanad_islamic_app'
       },
       {
-        id: 'brand-identity', filter: 'graphic', service: 'DESIGN', count: 16,
-        cover: 'graphic/شعار العيادة-01.jpg',
-        images: [
-          'graphic/1-01.jpg','graphic/2.jpg','graphic/3.jpg','graphic/Artboard 1.jpg',
-          'graphic/New Project.png','graphic/POSTER 2.jpg','graphic/wahas.jpg',
-          'graphic/1ربيع.png2.png','graphic/الجمعه ااعياده.jpg','graphic/تهنئة 1.jpg',
-          'graphic/دعوة زفاف.jpg','graphic/دعوة زفاف عبالله صالح.jpg','graphic/شعار العيادة-01.jpg',
-          'graphic/لوحه1.jpg','graphic/مولود.jpg','graphic/Business card.pdf'
-        ]
+        id: 'personal-portfolio',
+        filter: 'web',
+        badge: 'WEB PLATFORM',
+        icon: 'fa-globe',
+        image: 'images/previews/portfolio.webp',
+        titleAr: 'الموقع الشخصي والبورتفوليو',
+        titleEn: 'Personal Portfolio Website',
+        descAr: 'موقع شخصي تفاعلي يجمع المشاريع البرمجية ومعرض الأعمال الهندسية والتصميمية مع 10 ثيمات لونية وخلفية شبكية متحركة.',
+        descEn: 'Interactive personal website uniting software projects and design portfolio with 10 color palettes and animated network background.',
+        stack: ['HTML', 'CSS', 'JavaScript', 'Python'],
+        liveUrl: 'https://osamasanad2.github.io/osama-sanad-portfolio/',
+        repoUrl: 'https://github.com/osamasanad2/osama-sanad-portfolio'
       },
       {
-        id: 'ui-design', filter: 'uiux', service: 'DESIGN', count: 7,
-        cover: 'uiux/Screenshot from 2025-12-16 09-34-15.png',
-        images: [
-          'uiux/Screenshot from 2025-12-16 09-34-15.png',
-          'uiux/Screenshot from 2025-12-16 09-34-31.png',
-          'uiux/Screenshot from 2025-12-16 09-34-41.png',
-          'uiux/Screenshot from 2025-12-16 09-35-04.png',
-          'uiux/Screenshot from 2025-12-16 09-35-26.png',
-          'uiux/Screenshot from 2025-12-16 09-35-36.png',
-          'uiux/Screenshot from 2025-12-16 09-35-55.png'
-        ]
+        id: 'sanad-tech-platform',
+        filter: 'web',
+        badge: 'WEB PLATFORM',
+        icon: 'fa-layer-group',
+        image: 'images/previews/sanad-tech.webp',
+        titleAr: 'منصة سند تك — Sanad Tech',
+        titleEn: 'Sanad Tech Platform',
+        descAr: 'منصة ثنائية اللغة لعرض خدمات التقنية والهندسة والتصميم مع حركات GSAP، ربط مباشر بواتساب، ومساعد محادثة ذكي.',
+        descEn: 'Bilingual platform presenting technology, engineering, and design services with GSAP animations, WhatsApp integration, and chatbot.',
+        stack: ['HTML', 'CSS', 'JavaScript', 'GSAP'],
+        liveUrl: 'https://osamasanad2.github.io/SanadTech_platform/',
+        repoUrl: 'https://github.com/osamasanad2/SanadTech_platform'
       },
       {
-        id: 'motion-video', filter: 'uiux', service: 'MEDIA', count: 1,
-        cover: 'uiux/Screenshot from 2025-12-16 09-35-04.png',
-        images: ['uiux/video.webm']
-      },
-      {
-        id: 'ibrahim-app', filter: 'software', service: 'TECH', count: 1,
-        cover: 'software/ibrahim_app_icon.png',
-        images: ['software/ibrahim_app_icon.png']
-      },
-      {
-        id: 'portfolio-website', filter: 'software', service: 'TECH', count: 1,
-        images: []
-      },
-      {
-        id: 'gallery-generator', filter: 'software', service: 'TECH', count: 1,
-        images: []
+        id: 'gallery-data-generator',
+        filter: 'tools',
+        badge: 'AUTOMATION TOOL',
+        icon: 'fa-terminal',
+        image: null,
+        titleAr: 'أداة توليد بيانات المعرض',
+        titleEn: 'Gallery Data Generator',
+        descAr: 'أداة Python لأتمتة فحص مجلدات المشاريع وتوليد ملفات بيانات المعرض (صور، فيديوهات، ومستندات) تلقائياً بصيغة JavaScript.',
+        descEn: 'Python automation utility that scans project asset folders and automatically generates JavaScript gallery data catalogs.',
+        stack: ['Python', 'Automation', 'JavaScript'],
+        liveUrl: '',
+        repoUrl: ''
       }
     ],
 
@@ -528,7 +541,7 @@
       if (s.text) {
         inner = '<span class="stat-label-wide">' + t(s.key) + '</span>';
       } else {
-        inner = '<span class="stat-num" data-count="' + s.count + '">0</span>'
+        inner = '<span class="stat-num" data-count="' + s.count + '">' + s.count + '</span>'
           + (s.suffix === '+' ? '<span class="stat-plus">+</span>' : s.suffix === '°' ? '<span class="stat-deg">°</span>' : '')
           + '<span class="stat-label">' + t(s.key) + '</span>';
       }
@@ -607,36 +620,52 @@
   function renderPortfolioFilters() {
     var container = document.getElementById('portfolio-filters');
     if (!container) return;
+    var isAr = STATE.lang === 'ar';
     container.innerHTML = DATA.portfolioFilters.map(function (f) {
       return '<button class="filter-btn' + (activeFilter === f.id ? ' active' : '') + '" data-filter="' + f.id + '">'
-        + t(f.i18nKey) + '</button>';
+        + (isAr ? f.labelAr : f.labelEn) + '</button>';
     }).join('');
   }
 
   function renderPortfolio() {
     var container = document.getElementById('portfolio-grid');
     if (!container) return;
+    var isAr = STATE.lang === 'ar';
 
     var filtered = activeFilter === 'all'
       ? DATA.projects
       : DATA.projects.filter(function (p) { return p.filter === activeFilter; });
 
     container.innerHTML = filtered.map(function (proj) {
-      var cover = getProjectCover(proj);
-      var style = cover
-        ? 'background-image: url(' + cover + '); background-size: cover; background-position: center;'
-        : 'background: linear-gradient(135deg, #0A1F44, #1E90FF);';
-      var serviceColors = {
-        'ARCH': '#AFA9EC', 'ENG': '#F0997B', 'DESIGN': '#5DCAA5', 'MEDIA': '#F2A623', 'TECH': '#1E90FF'
-      };
-      var color = serviceColors[proj.service] || '#1E90FF';
-      return '<div class="portfolio-card" data-project="' + proj.id + '">'
-        + '<div class="portfolio-img" style="' + style + '">'
-        + '<div class="portfolio-overlay">'
-        + '<span class="portfolio-tag" style="border-color: ' + color + '; color: ' + color + ';">' + proj.service + '</span>'
-        + '<h3 class="portfolio-name">' + t('portfolio.project.' + proj.id) + '</h3>'
-        + '<span class="portfolio-count">' + proj.count + ' ' + t('portfolio.items') + '</span>'
-        + '</div></div></div>';
+      var title = isAr ? proj.titleAr : proj.titleEn;
+      var desc = isAr ? proj.descAr : proj.descEn;
+      var mediaHtml = proj.image
+        ? '<div class="project-media"><img src="' + proj.image + '" alt="' + title + '" loading="lazy"></div>'
+        : '<div class="project-media project-media-icon"><i class="fas ' + proj.icon + '"></i></div>';
+
+      var stackHtml = (proj.stack || []).map(function (tech) {
+        return '<span class="project-tech">' + tech + '</span>';
+      }).join('');
+
+      var actionsHtml = '';
+      if (proj.liveUrl) {
+        actionsHtml += '<a href="' + proj.liveUrl + '" target="_blank" rel="noopener" class="project-link project-link-primary">'
+          + '<i class="fas fa-arrow-up-right-from-square"></i> ' + (isAr ? 'معاينة حية' : 'Live Demo') + '</a>';
+      }
+      if (proj.repoUrl) {
+        actionsHtml += '<a href="' + proj.repoUrl + '" target="_blank" rel="noopener" class="project-link project-link-secondary">'
+          + '<i class="fab fa-github"></i> ' + (isAr ? 'الكود' : 'GitHub') + '</a>';
+      }
+
+      return '<article class="project-card" data-project="' + proj.id + '">'
+        + mediaHtml
+        + '<div class="project-body">'
+        + '<span class="project-badge">' + proj.badge + '</span>'
+        + '<h3 class="project-title">' + title + '</h3>'
+        + '<p class="project-desc">' + desc + '</p>'
+        + '<div class="project-stack">' + stackHtml + '</div>'
+        + (actionsHtml ? '<div class="project-actions">' + actionsHtml + '</div>' : '')
+        + '</div></article>';
     }).join('');
   }
 
