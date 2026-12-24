@@ -12,42 +12,27 @@
 
     // إحصائيات الهيرو
     stats: [
-      { key: 'stats.1', count: 5, suffix: '+' },
+      { key: 'stats.1', count: 7, suffix: '+' },
       { key: 'stats.2', count: 360, suffix: '°' },
       { key: 'stats.3', count: null, text: true }
     ],
 
-    // الخدمات — أضف خدمة جديدة هنا فقط
+    // الخدمات — البرمجة والتصميم الجرافيكي فقط
     services: [
       {
-        id: 'tech', color: '#1E90FF', en: 'SANAD TECH',
+        id: 'tech', color: '#2ed4c7', en: 'SANAD WEB',
         i18nKey: 'services.cards.tech',
         items: ['services.cards.tech_l1','services.cards.tech_l2','services.cards.tech_l3','services.cards.tech_l4']
       },
       {
-        id: 'design', color: '#5DCAA5', en: 'SANAD DESIGN',
-        i18nKey: 'services.cards.design',
-        items: ['services.cards.design_l1','services.cards.design_l2','services.cards.design_l3','services.cards.design_l4']
-      },
-      {
-        id: 'media', color: '#F2A623', en: 'SANAD MEDIA',
-        i18nKey: 'services.cards.media',
-        items: ['services.cards.media_l1','services.cards.media_l2','services.cards.media_l3','services.cards.media_l4']
-      },
-      {
-        id: 'arch', color: '#AFA9EC', en: 'SANAD ARCH',
-        i18nKey: 'services.cards.arch',
-        items: ['services.cards.arch_l1','services.cards.arch_l2','services.cards.arch_l3','services.cards.arch_l4']
-      },
-      {
-        id: 'eng', color: '#F0997B', en: 'SANAD ENG',
-        i18nKey: 'services.cards.eng',
-        items: ['services.cards.eng_l1','services.cards.eng_l2','services.cards.eng_l3']
-      },
-      {
-        id: 'mobile', color: '#7C3AED', en: 'SANAD MOBILE',
+        id: 'mobile', color: '#38bdf8', en: 'SANAD MOBILE',
         i18nKey: 'services.cards.mobile',
         items: ['services.cards.mobile_l1','services.cards.mobile_l2','services.cards.mobile_l3','services.cards.mobile_l4']
+      },
+      {
+        id: 'design', color: '#5DCAA5', en: 'SANAD GRAPHIC',
+        i18nKey: 'services.cards.design',
+        items: ['services.cards.design_l1','services.cards.design_l2','services.cards.design_l3','services.cards.design_l4']
       },
       {
         id: 'full', color: '#FFFFFF', en: 'FULL PACKAGE',
@@ -201,29 +186,29 @@
      ========================================== */
   const I18N = {
     ar: {
-      'meta.title': 'SANAD — سند | تقنية · هندسة · تصميم',
-      'meta.desc': 'SANAD — شركة رقمية وهندسية وتصميمية يمنية. نبني أفكارك… واقعًا.',
+      'meta.title': 'SANAD — سند | برمجة · تصميم جرافيكي',
+      'meta.desc': 'SANAD — منصة متخصصة في البرمجة وتطوير التطبيقات والتصميم الجرافيكي. نبني أفكارك… واقعًا.',
       'nav.services': 'الخدمات',
       'nav.portfolio': 'الأعمال',
       'nav.about': 'من نحن',
       'nav.contact': 'تواصل',
       'nav.cta': 'ابدأ مشروعك',
-      'hero.title': 'حيث يلتقي الكود بالبناء',
-      'hero.subtitle': 'Where Code Meets Architecture',
-      'hero.desc': 'نحن في <strong>سند</strong> نجمع بين الخبرة الهندسية والتقنية الرقمية لنحوّل أفكارك إلى مشاريع متكاملة — من التصميم إلى التنفيذ.',
+      'hero.title': 'حيث يلتقي الإبداع بالبرمجة',
+      'hero.subtitle': 'Where Code Meets Creative Design',
+      'hero.desc': 'نحن في <strong>سند</strong> نجمع بين تطوير البرمجيات والتصميم الجرافيكي الاحترافي لنحوّل أفكارك إلى منتجات رقمية وهويات بصرية متكاملة.',
       'hero.btn1': 'اكتشف خدماتنا',
       'hero.btn2': 'تواصل معنا',
-      'stats.1': 'أقسام متخصصة',
-      'stats.2': 'حلول متكاملة',
-      'stats.3': 'فريق واحد · من الفكرة للتنفيذ',
+      'stats.1': 'مشاريع منجزة',
+      'stats.2': 'حلول برمجية وجرافيك',
+      'stats.3': 'فريق واحد · من الفكرة للإطلاق',
       'services.subtitle': 'Our Services',
       'services.title': 'خدماتنا',
-      'services.cards.tech': 'التقنية',
+      'services.cards.tech': 'تطوير الويب والأنظمة',
       'services.cards.tech_l1': 'تطوير المواقع',
       'services.cards.tech_l2': 'متاجر إلكترونية',
       'services.cards.tech_l3': 'أنظمة إدارية',
       'services.cards.tech_l4': 'حلول مخصصة',
-      'services.cards.design': 'التصميم',
+      'services.cards.design': 'التصميم الجرافيكي',
       'services.cards.design_l1': 'هويات بصرية',
       'services.cards.design_l2': 'سوشيال ميديا',
       'services.cards.design_l3': 'بروشورات',
@@ -322,24 +307,24 @@
       'footer.copyright': '© 2025 SANAD · جميع الحقوق محفوظة'
     },
     en: {
-      'meta.title': 'SANAD — Digital · Engineering · Design',
-      'meta.desc': 'SANAD — A Yemen-based digital, engineering & design company. We Build Your Ideas Into Reality.',
+      'meta.title': 'SANAD — Programming · Graphic Design',
+      'meta.desc': 'SANAD — A specialized platform for software development and graphic design. We Build Your Ideas Into Reality.',
       'nav.services': 'Services',
       'nav.portfolio': 'Portfolio',
       'nav.about': 'About',
       'nav.contact': 'Contact',
       'nav.cta': 'Start Project',
-      'hero.title': 'Where Code Meets Architecture',
-      'hero.subtitle': 'حيث يلتقي الكود بالبناء',
-      'hero.desc': 'At <strong>SANAD</strong>, we merge engineering expertise with digital technology to transform your ideas into integrated projects — from design to execution.',
+      'hero.title': 'Where Code Meets Creative Design',
+      'hero.subtitle': 'حيث يلتقي الإبداع بالبرمجة',
+      'hero.desc': 'At <strong>SANAD</strong>, we combine software engineering with professional graphic design to transform your ideas into complete digital products and brand identities.',
       'hero.btn1': 'Discover Services',
       'hero.btn2': 'Contact Us',
-      'stats.1': 'Specialized Divisions',
-      'stats.2': '360° Solutions',
-      'stats.3': 'One Team · Idea to Reality',
+      'stats.1': 'Completed Projects',
+      'stats.2': 'Code & Graphic Solutions',
+      'stats.3': 'One Team · Idea to Launch',
       'services.subtitle': 'خدماتنا',
       'services.title': 'Our Services',
-      'services.cards.tech': 'Technology',
+      'services.cards.tech': 'Web & Systems',
       'services.cards.tech_l1': 'Web Development',
       'services.cards.tech_l2': 'E-commerce',
       'services.cards.tech_l3': 'Management Systems',
