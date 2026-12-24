@@ -2356,3 +2356,80 @@ img { max-width: 100%; display: block; }
   .modal-service-card { padding: 14px 14px; }
   .modal-detail-box { padding: 18px; }
 }
+
+
+/* ============================================
+   UI/UX ENHANCEMENTS — Scroll Progress, Back-to-Top, Logo Polish
+   ============================================ */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #1E90FF, #38BDF8);
+  z-index: 10001;
+  transition: width 0.1s ease-out;
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.5);
+}
+
+.nav-logo-img,
+.footer-logo-img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 10px rgba(30, 144, 255, 0.35));
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-logo:hover .nav-logo-img {
+  transform: scale(1.08) rotate(-2deg);
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 92px;
+  left: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-light);
+  background: rgba(10, 31, 68, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 990;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+[dir="ltr"] .back-to-top {
+  left: auto;
+  right: 24px;
+}
+
+[data-theme="light"] .back-to-top {
+  background: rgba(255, 255, 255, 0.92);
+  color: #0A1F44;
+  box-shadow: 0 6px 20px rgba(10, 31, 68, 0.12);
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--blue);
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(30, 144, 255, 0.4);
+}

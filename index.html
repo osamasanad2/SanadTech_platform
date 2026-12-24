@@ -6,6 +6,10 @@
   <title data-i18n="meta.title">SANAD — سند | Digital · Engineering · Design</title>
   <meta name="description" data-i18n="meta.desc" content="SANAD — شركة رقمية وهندسية وتصميمية يمنية. نبني أفكارك… واقعًا.">
   <meta name="theme-color" content="#0A1F44">
+  <meta property="og:title" content="SANAD — سند | Digital · Engineering · Design">
+  <meta property="og:description" content="شركة رقمية وهندسية وتصميمية يمنية. نبني أفكارك… واقعًا.">
+  <meta property="og:image" content="images/logo-pro.jpg">
+  <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -17,12 +21,14 @@
 </head>
 <body>
 
+<div id="scroll-progress" aria-hidden="true"></div>
+
 <noscript><style>#loading-screen{display:none!important}</style></noscript>
 
 <!-- ============ LOADING SCREEN ============ -->
 <div id="loading-screen">
   <div class="loader-logo">
-    <img src="images/logo.png" alt="SANAD" class="loader-img">
+    <img src="images/logo-mark.svg" alt="SANAD" class="loader-img">
     <div class="loader-text">
       <span class="loader-ar">سند</span>
       <span class="loader-en">SANAD</span>
@@ -34,7 +40,7 @@
 <nav id="navbar">
   <div class="container nav-container">
     <a href="#" class="nav-logo">
-      <img src="images/logo.png" alt="SANAD" class="nav-logo-img">
+      <img src="images/logo-mark.svg" alt="SANAD" class="nav-logo-img">
       <div class="logo-text">
         <span class="logo-ar">سند</span>
         <span class="logo-en">SANAD</span>
@@ -164,7 +170,7 @@
     <div class="footer-grid">
       <div class="footer-col footer-brand">
         <div class="footer-logo">
-          <img src="images/logo.png" alt="SANAD" class="footer-logo-img">
+          <img src="images/logo-mark.svg" alt="SANAD" class="footer-logo-img">
           <span class="footer-logo-text">سند</span>
         </div>
         <p class="footer-slogan" data-i18n="footer.slogan">نبني أفكارك… واقعًا</p>
@@ -193,17 +199,21 @@
       <div class="footer-col">
         <h4 class="footer-title" data-i18n="footer.col4.title">متابعة</h4>
         <div class="footer-social">
-          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/967774561368" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#contact" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#contact" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p data-i18n="footer.copyright">&copy; 2025 SANAD · جميع الحقوق محفوظة</p>
+      <p data-i18n="footer.copyright">&copy; 2026 SANAD · جميع الحقوق محفوظة</p>
     </div>
   </div>
 </footer>
+
+<button id="back-to-top" class="back-to-top" aria-label="العودة للأعلى">
+  <i class="fas fa-arrow-up"></i>
+</button>
 
 <!-- ============ SERVICE MODAL ============ -->
 <div id="service-modal" class="service-modal" aria-hidden="true">
