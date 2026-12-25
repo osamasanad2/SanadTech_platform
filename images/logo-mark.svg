@@ -1,22 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
-  <defs>
-    <linearGradient id="sanadTeal" x1="18" y1="12" x2="102" y2="108" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#67E8F9"/>
-      <stop offset="50%" stop-color="#2ED4C7"/>
-      <stop offset="100%" stop-color="#0B6B6A"/>
-    </linearGradient>
-    <linearGradient id="sanadLight" x1="20" y1="10" x2="100" y2="110" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ECFEFF"/>
-      <stop offset="100%" stop-color="#99F6E4"/>
-    </linearGradient>
-  </defs>
-  <!-- Isometric Architectural Hexagon S-Mark -->
-  <path d="M60 10L98 32V49L60 27L38 40L82 65.5V88L60 101L22 79V62L60 84L82 71L38 45.5V23L60 10Z" fill="url(#sanadTeal)"/>
-  <!-- Inner Precision Highlights -->
-  <path d="M60 10L98 32L88 37.8L60 21.5L38 34.2V23L60 10Z" fill="url(#sanadLight)" opacity="0.85"/>
-  <path d="M22 79L60 101V90L32 73.8L22 79Z" fill="url(#sanadLight)" opacity="0.5"/>
-  <!-- Digital Circuit Nodes -->
-  <circle cx="98" cy="32" r="4.5" fill="#67E8F9"/>
-  <circle cx="22" cy="79" r="4.5" fill="#2ED4C7"/>
-  <circle cx="60" cy="55.5" r="3.5" fill="#FFFFFF"/>
+  <!-- Razor-sharp minimal geometric S monogram matching SANAD brand mark -->
+  <!-- Top chevron + upper ribbon -->
+  <polygon points="60,12 96,33 84,40 60,26 36,40 24,33" fill="#FFFFFF"/>
+  <!-- Upper-right teal accent slash -->
+  <polygon points="99,35 107,40 93,48 85,43" fill="#2ED4C7"/>
+  <!-- Center interlocking diagonals -->
+  <polygon points="24,41 84,76 72,83 24,55" fill="#FFFFFF"/>
+  <polygon points="96,79 36,44 48,37 96,65" fill="#FFFFFF"/>
+  <!-- Lower-left teal accent slash -->
+  <polygon points="21,85 13,80 27,72 35,77" fill="#2ED4C7"/>
+  <!-- Bottom chevron -->
+  <polygon points="60,108 24,87 36,80 60,94 84,80 96,87" fill="#FFFFFF"/>
 </svg>
