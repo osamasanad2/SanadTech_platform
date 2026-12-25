@@ -3205,3 +3205,33 @@ a,
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ============================================
+   CRISP VISIBLE NETWORK BACKGROUND (PORTFOLIO STYLE)
+   ============================================ */
+#particles-canvas,
+.hero-overlay {
+  display: none !important;
+}
+
+.network-background {
+  opacity: 0.95 !important;
+  z-index: 0 !important;
+}
+
+.hero,
+.section-dark,
+.section-white,
+.section-alt {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+[data-theme="light"] .hero,
+[data-theme="light"] .section-dark,
+[data-theme="light"] .section-white,
+[data-theme="light"] .section-alt {
+  background: transparent !important;
+}
